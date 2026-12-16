@@ -1,0 +1,29 @@
+# Manual comparison of the endpoint registry with Garmin's published Personal API spec.
+# Downloads only the public Swagger docs page; no Garmin key or account is used.
+# The spec is never committed or uploaded as an artifact. Run by a maintainer before a
+# release; there is no schedule, so the workflow does not fetch Garmin pages automatically.
+name: API drift
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run api:spec:fetch
+      - name: Compare spec with registry (report in the job summary)
+        run: npm run api:diff
+      - run: npm run api:coverage

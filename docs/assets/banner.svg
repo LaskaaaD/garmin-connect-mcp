@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="garmin-connect-mcp: Local read-only MCP server for Garmin Connect Personal API">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base canvas -->
+  <rect width="1200" height="320" rx="14" fill="#0B111A"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)" opacity="0.55"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#1F2D40" stroke-width="2"/>
+
+  <!-- Left top accent bar -->
+  <rect x="48" y="42" width="52" height="5" rx="2.5" fill="#0094E8"/>
+
+  <!-- Title & Subtitle -->
+  <text x="48" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="38" font-weight="700" fill="#F8FAFC" letter-spacing="-0.5">@laskaaad/garmin-connect-mcp</text>
+  <text x="48" y="132" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">Unofficial, read-only, privacy-first MCP server for the official Garmin Connect Personal API</text>
+
+  <!-- Architecture Flow Diagram -->
+  <!-- Box 1: Garmin Personal API -->
+  <rect x="48" y="170" width="290" height="92" rx="10" fill="#111B29" stroke="#25364D" stroke-width="1.5"/>
+  <text x="68" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#38BDF8">OFFICIAL HTTPS API</text>
+  <text x="68" y="226" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F1F5F9">Garmin Connect Personal</text>
+  <text x="68" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">28 endpoints · your own API key</text>
+
+  <!-- Arrow 1 -->
+  <line x1="338" y1="216" x2="424" y2="216" stroke="#0094E8" stroke-width="2"/>
+  <polygon points="424,210 436,216 424,222" fill="#0094E8"/>
+  <text x="387" y="206" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">HTTPS</text>
+
+  <!-- Box 2: Local MCP Server -->
+  <rect x="438" y="170" width="324" height="92" rx="10" fill="#102033" stroke="#0094E8" stroke-width="2"/>
+  <text x="458" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">LOCAL STDIO SERVER</text>
+  <text x="458" y="226" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">garmin-connect-mcp</text>
+  <text x="458" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">read-only · allowlist · 2 deps</text>
+
+  <!-- Arrow 2 -->
+  <line x1="762" y1="216" x2="848" y2="216" stroke="#22C55E" stroke-width="2"/>
+  <polygon points="848,210 860,216 848,222" fill="#22C55E"/>
+  <text x="811" y="206" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">stdio</text>
+
+  <!-- Box 3: AI Agent -->
+  <rect x="862" y="170" width="290" height="92" rx="10" fill="#111B29" stroke="#25364D" stroke-width="1.5"/>
+  <text x="882" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#4ADE80">MCP CLIENT / AGENT</text>
+  <text x="882" y="226" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F1F5F9">Claude · Cursor · Custom</text>
+  <text x="882" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">sleep · HRV · recovery · training</text>
+
+  <!-- Bottom stat strip -->
+  <text x="48" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">APACHE-2.0   ·   NODE &gt;= 22.12   ·   NO SCRAPING   ·   NO OPEN PORTS   ·   690+ TESTS</text>
+</svg>

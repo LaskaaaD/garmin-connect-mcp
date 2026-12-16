@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "garmin": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@SCOPE/garmin-connect-mcp"],
+      "env": {
+        "GARMIN_API_KEY_FILE": "${GARMIN_API_KEY_FILE}"
+      }
+    }
+  }
+}

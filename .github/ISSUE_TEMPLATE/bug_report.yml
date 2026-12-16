@@ -1,0 +1,46 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not include API keys, tokens or real health data.** Replace values with made-up ones.
+        Security problems: report privately (see SECURITY.md), not here.
+  - type: input
+    id: version
+    attributes:
+      label: Server version
+      description: Output of `garmin-connect-mcp --version`
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Node.js version, OS and MCP client
+      placeholder: Node 24.1, macOS 26, Claude Code 3.2
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and error code
+      placeholder: get_sleep, UPSTREAM_INVALID_RESPONSE
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `garmin-connect-mcp doctor` (it never prints the key)
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This report contains no API key, token or real personal/health data.
+          required: true

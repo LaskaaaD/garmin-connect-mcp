@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "garmin": {
+      "command": "npx",
+      "args": ["-y", "@SCOPE/garmin-connect-mcp"],
+      "env": {
+        "GARMIN_API_KEY_FILE": "/absolute/path/to/garmin-api-key",
+        "GARMIN_TIMEZONE": "America/Chicago"
+      }
+    },
+    "garmin-planner": {
+      "command": "npx",
+      "args": ["-y", "@SCOPE/garmin-connect-mcp"],
+      "env": {
+        "GARMIN_API_KEY_FILE": "/absolute/path/to/garmin-api-key",
+        "GARMIN_TOOLSETS": "composite"
+      }
+    }
+  }
+}

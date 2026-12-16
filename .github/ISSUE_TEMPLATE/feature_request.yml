@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an improvement.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project only uses the official Garmin Connect Personal API. Features that need
+        unofficial endpoints, login flows or scraping are out of scope (see docs/limitations.md).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you or your agent want to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+  - type: input
+    id: endpoint
+    attributes:
+      label: Personal API endpoint(s) involved, if known
