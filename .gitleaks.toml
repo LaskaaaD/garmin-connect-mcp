@@ -1,0 +1,9 @@
+title = "garmin-connect-mcp gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Synthetic placeholder key used in unit tests"
+paths = ['''^tests/unit/config\.test\.ts$''']
+regexes = ['''synthetic-key-123456''']
